@@ -1,0 +1,197 @@
+{
+  "Pooled": {
+    "rank_gaps": {
+      "Group": "Pooled",
+      "Athletes": 62,
+      "WTT closer": 38,
+      "TTS closer": 17,
+      "Equal gaps": 7,
+      "WTT mean gap": 2.4516129032258065,
+      "TTS mean gap": 4.274193548387097
+    },
+    "correlations": {
+      "Spearman": {
+        "WTT": 0.9294770905157524,
+        "TTS": 0.7833543190597693,
+        "observed_tts_minus_wtt": -0.14612277145598318,
+        "bootstrap": {
+          "Group": "Pooled",
+          "Measure": "Spearman",
+          "Mean gap": -0.1479582361207905,
+          "95% lower": -0.2625891263882386,
+          "95% upper": -0.06022086540654701,
+          "Tail area": 0.0004,
+          "Draws": 10000,
+          "Seed": 2026
+        }
+      },
+      "Kendall": {
+        "WTT": 0.7849775466293438,
+        "TTS": 0.6037037882063534,
+        "observed_tts_minus_wtt": -0.18127375842299043,
+        "bootstrap": {
+          "Group": "Pooled",
+          "Measure": "Kendall",
+          "Mean gap": -0.1818954957226736,
+          "95% lower": -0.2902463713781369,
+          "95% upper": -0.07916571684183875,
+          "Tail area": 0.0006,
+          "Draws": 10000,
+          "Seed": 2026
+        }
+      }
+    },
+    "cv": {
+      "WTT": {
+        "Group": "Pooled",
+        "System": "WTT",
+        "Folds": 5,
+        "Repeats": 10,
+        "Seed": 2026,
+        "Mean RMSE": 0.2666881519291485,
+        "Mean MAE": 0.206066920900319,
+        "Mean R²": 0.8538897498925369
+      },
+      "TTS": {
+        "Group": "Pooled",
+        "System": "TTS",
+        "Folds": 5,
+        "Repeats": 10,
+        "Seed": 2026,
+        "Mean RMSE": 0.4326502368530979,
+        "Mean MAE": 0.3205144886249071,
+        "Mean R²": 0.6156151945083084
+      }
+    }
+  },
+  "Men": {
+    "rank_gaps": {
+      "Group": "Men",
+      "Athletes": 33,
+      "WTT closer": 21,
+      "TTS closer": 11,
+      "Equal gaps": 1,
+      "WTT mean gap": 2.727272727272727,
+      "TTS mean gap": 4.575757575757576
+    },
+    "correlations": {
+      "Spearman": {
+        "WTT": 0.9186930758238853,
+        "TTS": 0.7738592787350008,
+        "observed_tts_minus_wtt": -0.14483379708888444,
+        "bootstrap": {
+          "Group": "Men",
+          "Measure": "Spearman",
+          "Mean gap": -0.1462465008462214,
+          "95% lower": -0.3379151775727213,
+          "95% upper": -0.004064488293216938,
+          "Tail area": 0.044,
+          "Draws": 10000,
+          "Seed": 2027
+        }
+      },
+      "Kendall": {
+        "WTT": 0.7791472694447314,
+        "TTS": 0.6110067926059983,
+        "observed_tts_minus_wtt": -0.16814047683873312,
+        "bootstrap": {
+          "Group": "Men",
+          "Measure": "Kendall",
+          "Mean gap": -0.1677496366322965,
+          "95% lower": -0.3620731142428932,
+          "95% upper": 0.01446270600950338,
+          "Tail area": 0.0742,
+          "Draws": 10000,
+          "Seed": 2027
+        }
+      }
+    },
+    "cv": {
+      "WTT": {
+        "Group": "Men",
+        "System": "WTT",
+        "Folds": 5,
+        "Repeats": 10,
+        "Seed": 2027,
+        "Mean RMSE": 0.2017835861432019,
+        "Mean MAE": 0.1658992367396356,
+        "Mean R²": 0.8984385862329297
+      },
+      "TTS": {
+        "Group": "Men",
+        "System": "TTS",
+        "Folds": 5,
+        "Repeats": 10,
+        "Seed": 2027,
+        "Mean RMSE": 0.4105304984484102,
+        "Mean MAE": 0.3016466290974015,
+        "Mean R²": 0.5796470370422877
+      }
+    }
+  },
+  "Women": {
+    "rank_gaps": {
+      "Group": "Women",
+      "Athletes": 29,
+      "WTT closer": 17,
+      "TTS closer": 6,
+      "Equal gaps": 6,
+      "WTT mean gap": 2.1379310344827585,
+      "TTS mean gap": 3.9310344827586206
+    },
+    "correlations": {
+      "Spearman": {
+        "WTT": 0.9443349753694579,
+        "TTS": 0.804926108374384,
+        "observed_tts_minus_wtt": -0.13940886699507382,
+        "bootstrap": {
+          "Group": "Women",
+          "Measure": "Spearman",
+          "Mean gap": -0.1435192126120621,
+          "95% lower": -0.3303696560923462,
+          "95% upper": -0.02572251971230241,
+          "Tail area": 0.0076,
+          "Draws": 10000,
+          "Seed": 2028
+        }
+      },
+      "Kendall": {
+        "WTT": 0.812807881773399,
+        "TTS": 0.6354679802955665,
+        "observed_tts_minus_wtt": -0.17733990147783252,
+        "bootstrap": {
+          "Group": "Women",
+          "Measure": "Kendall",
+          "Mean gap": -0.1771670390866149,
+          "95% lower": -0.3307888040712468,
+          "95% upper": -0.04123711340206193,
+          "Tail area": 0.0098,
+          "Draws": 10000,
+          "Seed": 2028
+        }
+      }
+    },
+    "cv": {
+      "WTT": {
+        "Group": "Women",
+        "System": "WTT",
+        "Folds": 5,
+        "Repeats": 10,
+        "Seed": 2028,
+        "Mean RMSE": 0.3388675122495604,
+        "Mean MAE": 0.259829308100371,
+        "Mean R²": 0.8035771238972412
+      },
+      "TTS": {
+        "Group": "Women",
+        "System": "TTS",
+        "Folds": 5,
+        "Repeats": 10,
+        "Seed": 2028,
+        "Mean RMSE": 0.4433848640683066,
+        "Mean MAE": 0.3510777187561008,
+        "Mean R²": 0.6634979539859043
+      }
+    }
+  }
+}

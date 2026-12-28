@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c2742">
+<meta name="description" content="在 62 名运动员的匹配样本中，男、女两组的 WTT 积分排名都比 TTS 积分排名更接近奖金排名。">
+<title>以奖金为外部参照，比较 WTT 与 TTS 乒乓球排名体系</title>
+<link rel="stylesheet" href="/table-tennis-rankings/case.css">
+<script src="./viewer.js" defer></script>
+<link rel="alternate" hreflang="en" href="/table-tennis-rankings/"><script src="/language.js"></script><link href="/language.css" rel="stylesheet"></head>
+<body>
+<a href="#study" class="skip">跳至研究正文</a>
+<header><div class="wrap masthead">
+  <a href="/zh/" class="brand"><span aria-hidden="true">AJ</span> Augustus Ji</a>
+  <a href="/zh/#portfolio" class="back">返回作品集</a>
+<nav class="language" aria-label="切换语言"><a href="/table-tennis-rankings/" lang="en" hreflang="en">English</a><span lang="zh-CN" aria-current="page">简体中文</span></nav></div></header>
+
+<main id="study">
+  <div class="hero"><div class="wrap">
+    <p class="tag">体育数据分析 · 2026 年 12 月</p>
+    <h1>以奖金为外部参照，比较 WTT 与 TTS 乒乓球排名体系</h1>
+    <p class="summary">在 62 名运动员的匹配样本中，男、女两组的 WTT 积分排名都比 TTS 积分排名更接近奖金排名。</p><p class="byline">科研作品集｜Augustus Ji</p><div class="hero-links"><a href="#figures">浏览图表</a><a href="#downloads">研究资料</a></div>
+  </div></div>
+  <div class="wrap layout">
+    <nav aria-label="本页目录"><div class="contents">
+      <strong>本页目录</strong>
+      <a href="#question">研究问题</a>
+<a href="#sample">数据与样本</a>
+<a href="#agreement">排名一致性</a>
+<a href="#prediction">预测</a>
+<a href="#gaps">个人排名偏差</a>
+<a href="#uncertainty">不确定性</a>
+<a href="#limits">研究局限</a>
+<a href="#figures">图表</a>
+<a href="#downloads">下载</a>
+    </div></nav>
+    <article aria-label="研究详情">
+      <section id="question"><h2>研究问题</h2>
+
+<p class="question">不同的乒乓球世界排名体系在多大程度上反映了运动员的奖金收入排名？</p>
+<p>在这项自主研究中，我将同一批运动员的 WTT 和 TTS 排名分别与他们的奖金排名进行比较。两套体系的积分尺度不同。比较名次，就能看出哪套体系更倾向于把奖金收入最高的运动员排在前列。</p>
+<p>在男子组样本中，奖金最高的 10 人全部进入 WTT 前十，其中 9 人进入 TTS 前十。女子组相应的人数为 9 人和 8 人。如果把比较范围扩大到全组，WTT 排名与奖金排名是否仍然更一致？</p>
+<p>奖金只是一项外部参照，不能代表竞技能力。参赛资格、运动员选择参加的赛事和各项赛事的奖金池规模都会影响收入。这些比较无法判断谁的球技更好，也不能证明排名积分会导致奖金收入变化。</p></section>
+<section id="sample"><h2>如何构建可比样本</h2>
+
+<p>初始资料包括 19 张截图。每套积分体系均提供男、女各自的前 50 名。奖金榜合并了男、女两组，截图截至第 113 名。仅保留三份榜单均有记录的运动员后，样本共 62 人，其中男子 33 人、女子 29 人。其余 51 条记录未纳入比较。对奖金榜截图中未出现的运动员，研究没有填补其奖金数值。</p>
+<p>这 62 人的奖金从 $30,275 到 $504,517 不等，合计 $8,744,008。在男、女各组内，分别按奖金美元数和两套积分从高到低排序，数值相同者取所占名次的平均值。这样，三种排名就有了相同的比较基础。<a href="#fig-S1">早期探索性拟合图</a>展示了排除部分运动员后，原始榜单中的名次空缺会带来什么影响。</p></section>
+<section id="agreement"><h2>排名有多一致？</h2>
+
+<p>本研究的主要指标是斯皮尔曼秩相关系数（Spearman ρ），用来比较运动员在两份榜单中的相对位置。如果积分排名靠前的运动员通常也获得较多奖金，相关系数就为正。其取值范围是 −1 到 +1，+1 表示排序完全一致。</p>
+<p>肯德尔秩相关系数（Kendall τ-b）考察运动员两两之间的次序。任选两人，积分较高的人是否也获得了更多奖金？该指标比较两种排序中次序一致与相反的情况，同时考虑并列名次。本样本中，两项指标的结果都更支持 WTT。</p><div class="table-wrap" role="region" aria-label="与奖金排名的一致性" tabindex="0"><table><caption>与奖金排名的一致性</caption><thead><tr><th scope="col">组别</th><th scope="col">指标</th><th scope="col">WTT</th><th scope="col">TTS</th></tr></thead><tbody><tr><th scope="row">男子组</th><td>斯皮尔曼 ρ</td><td>0.919</td><td>0.774</td></tr><tr><th scope="row">男子组</th><td>肯德尔 τ-b</td><td>0.779</td><td>0.611</td></tr><tr><th scope="row">女子组</th><td>斯皮尔曼 ρ</td><td>0.944</td><td>0.805</td></tr><tr><th scope="row">女子组</th><td>肯德尔 τ-b</td><td>0.813</td><td>0.635</td></tr></tbody></table></div>
+<p>男子组斯皮尔曼 ρ 的近似 95% 区间，WTT 为 0.840 至 0.959，TTS 为 0.586 至 0.883。女子组相应的区间分别为 0.884 至 0.974 和 0.622 至 0.905。以上区间分别描述单个相关系数。<a href="#uncertainty">配对比较</a>则直接检验两者的差异。</p></section>
+<section id="prediction"><h2>用未参与训练的运动员数据检验预测效果</h2>
+
+<p>每个模型使用一套体系的原始积分来预测<strong>ln(1 + 奖金美元数)</strong>。取自然对数可以减小高额奖金的影响。针对每个组别和每套积分体系，分别用普通最小二乘法拟合一条包含截距和斜率的直线。全样本系数估计采用 HC3 稳健标准误。</p>
+<p>研究将每组样本分为五折，WTT 和 TTS 采用相同的划分。每个模型用其中四折训练，预测剩下一折的奖金对数值。依次轮换测试折，确保每一轮中每名运动员都恰好作为测试样本一次。研究先根据每轮所有测试样本的预测值计算均方根误差（RMSE），再对 10 轮结果取平均值。</p><div class="table-wrap" role="region" aria-label="交叉验证平均 RMSE（自然对数单位）" tabindex="0"><table><caption>交叉验证平均 RMSE（自然对数单位）</caption><thead><tr><th scope="col">组别</th><th scope="col">WTT</th><th scope="col">TTS</th></tr></thead><tbody><tr><th scope="row">男子组</th><td>0.202</td><td>0.411</td></tr><tr><th scope="row">女子组</th><td>0.339</td><td>0.443</td></tr></tbody></table></div>
+<p>RMSE 越低，预测误差越小。这些误差以自然对数为单位，不能直接解读为美元金额。两组中 WTT 的误差均较低。测试仅涵盖同一时期榜单中的运动员，对未来赛季奖金的预测能力尚难判断。</p></section>
+<section id="gaps"><h2>榜单前列与个人排名差异</h2>
+
+<p>比较前 20 名时，男、女两组奖金最高的 20 人中，各有 19 人进入 WTT 前 20 名。TTS 前 20 名涵盖其中的男子 17 人、女子 16 人。截取前 50 名或前 100 名时，因已涵盖组内所有人，两套排名与奖金排名的入选名单都完全重合。</p>
+<p>在匹配样本中，奖金最高的 10 名男子占男子组奖金总额的 56.9%，奖金最高的 10 名女子占女子组奖金总额的 64.3%。即使一套排名覆盖了很大比例的奖金，其给出的个人名次仍可能与奖金名次相差较远。</p>
+<p>对每名运动员，研究分别计算两套积分排名与其奖金排名之差的绝对值。<strong>38 人的 WTT 排名更接近奖金排名，17 人的 TTS 排名更接近，另有 7 人的两项偏差相同。</strong></p><div class="table-wrap" role="region" aria-label="哪套排名更接近奖金排名？" tabindex="0"><table><caption>哪套排名更接近奖金排名？</caption><thead><tr><th scope="col">组别</th><th scope="col">WTT</th><th scope="col">TTS</th><th scope="col">偏差相同</th></tr></thead><tbody><tr><th scope="row">男子组</th><td>21</td><td>11</td><td>1</td></tr><tr><th scope="row">女子组</th><td>17</td><td>6</td><td>6</td></tr></tbody></table></div></section>
+<section id="uncertainty"><h2>结果还有多大不确定性？</h2>
+
+<p>研究以运动员为单位，在每组内进行 10,000 次有放回重抽样。每名运动员的两项积分与奖金始终配对保留。每次重抽样均按以下方向计算相关系数之差，即<strong>TTS 减去 WTT</strong>。差值为负表示 WTT 的相关性更强。取差值的第 2.5 和第 97.5 百分位数作为配对 95% 区间的两个端点。</p><div class="table-wrap" role="region" aria-label="实测差值与配对自助法区间" tabindex="0"><table><caption>实测差值与配对自助法区间</caption><thead><tr><th scope="col">组别</th><th scope="col">指标</th><th scope="col">差值</th><th scope="col">95% 区间</th></tr></thead><tbody><tr><th scope="row">男子组</th><td>斯皮尔曼</td><td>−0.145</td><td>[−0.338, −0.004]</td></tr><tr><th scope="row">男子组</th><td>肯德尔</td><td>−0.168</td><td>[−0.362, 0.014]</td></tr><tr><th scope="row">女子组</th><td>斯皮尔曼</td><td>−0.139</td><td>[−0.330, −0.026]</td></tr><tr><th scope="row">女子组</th><td>肯德尔</td><td>−0.177</td><td>[−0.331, −0.041]</td></tr></tbody></table></div>
+<p>两组的斯皮尔曼差值区间都在零以下。男子组区间的上限接近零。<strong>男子组肯德尔差值区间包含零，因此这项比较尚无定论。</strong></p><figure id="fig-corrected">
+    <figcaption><strong>图 12 · 已更正行标签与刻度</strong><p class="guide">每个差值均用 TTS 相关系数减去 WTT 相关系数。圆点表示自助法重抽样所得差值的均值，横线覆盖每组 10,000 次配对重抽样结果中间的 95%。第 4 行是男子组肯德尔系数差值，区间包含零。合并组将积分尺度不同的两组放在一起，仅供补充参考。</p></figcaption>
+    <a href="./12-bootstrap-corrected.zh.svg" class="enlarge image-link" aria-label="打开图 12 · 已更正行标签与刻度"><img src="./12-bootstrap-corrected.zh.svg" width="1080" height="610" alt="TTS 减去 WTT 的配对差值区间。男、女两组的斯皮尔曼差值区间均低于零，只有男子组的肯德尔差值区间包含零。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="./12-bootstrap-corrected.zh.svg" class="enlarge" aria-label="放大图 12 · 已更正行标签与刻度">放大</a>
+    <a href="./12-bootstrap-corrected.zh.svg" download aria-label="下载图 12 · 已更正行标签与刻度（SVG）">下载 SVG</a><a href="/table-tennis-rankings/evidence/12-bootstrap-corrected.svg" download>下载英文更正版 SVG</a><span>1,080 × 610</span></div></figure>
+<p>先从合并样本中分别剔除奖金最高的 1 人、3 人或 5 人，再按性别分组，斯皮尔曼相关系数的高低次序均未改变。剔除前 5 人后，男子组 WTT 与 TTS 的系数分别为 0.902 和 0.748，女子组分别为 0.923 和 0.733。</p>
+<p class="correction"><b>图 12 勘误。</b>上方更正图依据自助法结果工作簿绘制。原始 PNG 的行标签顺序颠倒，横轴刻度值被四舍五入为整数。圆点表示自助法重抽样的差值均值，可能与表中的原样本差值略有不同。</p><figure id="fig-12">
+    <figcaption><strong>图 12 · 行标签顺序颠倒的原始 PNG</strong><p class="warning">仅供存档。此原图的行标签和刻度有误，请以上方更正图为准。</p><a href="#fig-corrected">查看图 12 更正版</a><p class="guide">原始 PNG 中 6 行标签的顺序全部颠倒，横轴小数刻度被四舍五入为整数。请勿依据原图的标签或刻度值解读。自上而下的正确顺序是合并组斯皮尔曼、合并组肯德尔、男子组斯皮尔曼、男子组肯德尔、女子组斯皮尔曼、女子组肯德尔。第 4 行为男子组肯德尔。</p></figcaption>
+    <a href="/table-tennis-rankings/figures/12_bootstrap_intervals.png" class="enlarge image-link" aria-label="打开图 12 · 行标签顺序颠倒的原始 PNG"><img src="/table-tennis-rankings/figures/12_bootstrap_intervals.png" width="2000" height="1320" alt="行标签顺序颠倒的原图。从上往下第 4 条横线代表男子组肯德尔差值，其区间跨过零。请参阅更正图。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="/table-tennis-rankings/figures/12_bootstrap_intervals.png" class="enlarge" aria-label="放大图 12 · 行标签顺序颠倒的原始 PNG">放大</a>
+    <a href="/table-tennis-rankings/figures/12_bootstrap_intervals.png" download aria-label="下载图 12 · 行标签顺序颠倒的原始 PNG（PNG）">下载 PNG</a><span>2,000 × 1,320</span></div></figure></section>
+<section id="limits"><h2>这些比较能说明什么？</h2>
+
+<p>入选样本的运动员通常在两套排名中都比较靠前，且奖金足以进入所截取的榜单。样本规模与筛选条件限制了结论的推广范围。结果只描述两套排名与一项外部参照的关联，不能证明某一体系在所有情况下都更优。今后可以结合后续比赛结果以及按参赛情况调整的奖金，检验这些发现是否也适用于其他结果指标。</p>
+<p>首张 WTT 男子榜单截图标明的日期为 2026 年 12 月 14 日所在周。女子榜单截图没有独立的日期标题。研究假设各榜单处于同一时期，但奖金的确切统计时段和 TTS 的发布日期仍未核实。现有记录也无法确认奖金涵盖哪些赛事类别、额外奖励或其他款项。</p>
+<p>来源标注取自项目截图。项目未保留直达这些特定榜单的永久链接，也未能确认是否获准转发榜单。原始截图和匹配后的运动员个人记录均不公开。</p></section>
+<section id="figures"><h2>原始图表与读图指南</h2>
+<p>中文原图均保留完整分辨率，每张图都配有读图说明。选择图表即可放大查看或下载原文件。图 10 和图 11 包含运动员的参赛姓名。</p><div class="fig-links" aria-label="图表索引" role="navigation"><a href="#fig-01">排名积分与奖金</a><a href="#fig-02">对数尺度下的奖金</a><a href="#fig-03">积分与奖金的相关性</a><a href="#fig-04">对数奖金的线性拟合与局部拟合</a><a href="#fig-05">与奖金榜前列的重合程度</a><a href="#fig-06">按 TTS 积分分组的奖金中位数</a><a href="#fig-07">按 WTT 积分分组的奖金中位数</a><a href="#fig-08">两套积分体系下的分组奖金中位数</a><a href="#fig-09">前 K 名的奖金占比</a><a href="#fig-10">两套排名之间最大的名次差</a><a href="#fig-11">对每名运动员而言，哪套排名更接近奖金排名？</a><a href="#fig-corrected">配对差值（更正版）</a><a href="#fig-13">标准化排名积分的分布</a><a href="#fig-S1">使用原始世界排名的探索性拟合</a></div><figure id="fig-01">
+    <figcaption><strong>图 1 · 排名积分与奖金</strong><p class="guide">每个点代表一名匹配成功的运动员。左列为 TTS，右列为 WTT，上排为男子组，下排为女子组。曲线表示局部平均趋势。横轴为积分，纵轴为奖金（美元）。女子组图中的最低刻度低于零，但所有奖金记录均为正数。</p></figcaption>
+    <a href="/table-tennis-rankings/figures/01_points_vs_prize.png" class="enlarge image-link" aria-label="打开图 1 · 排名积分与奖金"><img src="/table-tennis-rankings/figures/01_points_vs_prize.png" width="2000" height="1320" alt="4 张散点图展示积分与奖金美元数的关系。男、女两组中，WTT 的散点都更集中在上升曲线附近。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="/table-tennis-rankings/figures/01_points_vs_prize.png" class="enlarge" aria-label="放大图 1 · 排名积分与奖金">放大</a>
+    <a href="/table-tennis-rankings/figures/01_points_vs_prize.png" download aria-label="下载图 1 · 排名积分与奖金（PNG）">下载 PNG</a><span>2,000 × 1,320</span></div></figure><figure id="fig-02">
+    <figcaption><strong>图 2 · 对数尺度下的奖金</strong><p class="guide">图中仍为同一批 62 条观测记录，纵轴变换为 ln(1 + 奖金美元数)。曲线为局部加权拟合结果。上排为男子组，下排为女子组，左列为 TTS，右列为 WTT。对数刻度值经过四舍五入。这一变换不改变奖金的排序。</p></figcaption>
+    <a href="/table-tennis-rankings/figures/02_points_vs_log_prize.png" class="enlarge image-link" aria-label="打开图 2 · 对数尺度下的奖金"><img src="/table-tennis-rankings/figures/02_points_vs_log_prize.png" width="2000" height="1320" alt="4 张散点图显示对数变换后仍呈上升趋势，TTS 的散点更分散。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="/table-tennis-rankings/figures/02_points_vs_log_prize.png" class="enlarge" aria-label="放大图 2 · 对数尺度下的奖金">放大</a>
+    <a href="/table-tennis-rankings/figures/02_points_vs_log_prize.png" download aria-label="下载图 2 · 对数尺度下的奖金（PNG）">下载 PNG</a><span>2,000 × 1,320</span></div></figure><figure id="fig-03">
+    <figcaption><strong>图 3 · 积分与奖金的相关性</strong><p class="guide">左图为男子组，右图为女子组。圆点代表皮尔逊、斯皮尔曼和肯德尔相关系数，横线为各系数的近似 95% 区间。蓝色代表 TTS，橙色代表 WTT。横轴刻度为 −1、−0.5、0、0.5 和 1。由于正态近似没有边界限制，有两个肯德尔近似区间的上限超过了 1，但相关系数本身不会超过 1。比较差异时请参阅更正后的配对比较图。</p></figcaption>
+    <a href="/table-tennis-rankings/figures/03_correlations.png" class="enlarge image-link" aria-label="打开图 3 · 积分与奖金的相关性"><img src="/table-tennis-rankings/figures/03_correlations.png" width="2000" height="1320" alt="男、女两组的三项相关系数均为 WTT 更高。配对比较见图 12 更正版。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="/table-tennis-rankings/figures/03_correlations.png" class="enlarge" aria-label="放大图 3 · 积分与奖金的相关性">放大</a>
+    <a href="/table-tennis-rankings/figures/03_correlations.png" download aria-label="下载图 3 · 积分与奖金的相关性（PNG）">下载 PNG</a><span>2,000 × 1,320</span></div></figure><figure id="fig-04">
+    <figcaption><strong>图 4 · 对数奖金的线性拟合与局部拟合</strong><p class="guide">直线为普通最小二乘拟合结果，绿色曲线反映局部趋势的变化。每个组别与每套积分体系分别建模。上排为男子组，下排为女子组，左列为 TTS，右列为 WTT。纵轴为 ln(1 + 奖金美元数)，刻度标签经过四舍五入。图中各线描述全样本的拟合结果，交叉验证表则报告未参与训练的运动员的预测误差。</p></figcaption>
+    <a href="/table-tennis-rankings/figures/04_regression_lowess.png" class="enlarge image-link" aria-label="打开图 4 · 对数奖金的线性拟合与局部拟合"><img src="/table-tennis-rankings/figures/04_regression_lowess.png" width="2000" height="1320" alt="4 张图比较直线拟合与平滑曲线拟合。WTT 观测点更集中在拟合线附近。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="/table-tennis-rankings/figures/04_regression_lowess.png" class="enlarge" aria-label="放大图 4 · 对数奖金的线性拟合与局部拟合">放大</a>
+    <a href="/table-tennis-rankings/figures/04_regression_lowess.png" download aria-label="下载图 4 · 对数奖金的线性拟合与局部拟合（PNG）">下载 PNG</a><span>2,000 × 1,320</span></div></figure><figure id="fig-05">
+    <figcaption><strong>图 5 · 与奖金榜前列的重合程度</strong><p class="guide">横轴位置 1、2、3、4 分别对应 K = 10、20、50、100。蓝色圆点表示 TTS，橙色方块表示 WTT。实心符号为男子组，空心符号为女子组。纵轴为重合人数除以 K 和组内人数中的较小值。K = 50 或 100 时，两套排名都涵盖全组。</p></figcaption>
+    <a href="/table-tennis-rankings/figures/05_top_k_overlap.png" class="enlarge image-link" aria-label="打开图 5 · 与奖金榜前列的重合程度"><img src="/table-tennis-rankings/figures/05_top_k_overlap.png" width="2000" height="1320" alt="比较前 10 名和前 20 名时，WTT 与奖金榜的重合率更高。截取人数超过组内人数后，两套排名均与奖金榜完全重合。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="/table-tennis-rankings/figures/05_top_k_overlap.png" class="enlarge" aria-label="放大图 5 · 与奖金榜前列的重合程度">放大</a>
+    <a href="/table-tennis-rankings/figures/05_top_k_overlap.png" download aria-label="下载图 5 · 与奖金榜前列的重合程度（PNG）">下载 PNG</a><span>2,000 × 1,320</span></div></figure><figure id="fig-06">
+    <figcaption><strong>图 6 · 按 TTS 积分分组的奖金中位数</strong><p class="guide">从左到右按 TTS 积分从高到低分组。蓝线为男子组，紫线为女子组。纵轴为奖金中位数（美元）。每个小组有 5 至 7 名运动员，折线依积分顺序连接各组。</p></figcaption>
+    <a href="/table-tennis-rankings/figures/06_tts_quantiles.png" class="enlarge image-link" aria-label="打开图 6 · 按 TTS 积分分组的奖金中位数"><img src="/table-tennis-rankings/figures/06_tts_quantiles.png" width="2000" height="1320" alt="从第 1 组到第 5 组，两条奖金中位数曲线都呈下降趋势。男子最后两组的数值很接近。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="/table-tennis-rankings/figures/06_tts_quantiles.png" class="enlarge" aria-label="放大图 6 · 按 TTS 积分分组的奖金中位数">放大</a>
+    <a href="/table-tennis-rankings/figures/06_tts_quantiles.png" download aria-label="下载图 6 · 按 TTS 积分分组的奖金中位数（PNG）">下载 PNG</a><span>2,000 × 1,320</span></div></figure><figure id="fig-07">
+    <figcaption><strong>图 7 · 按 WTT 积分分组的奖金中位数</strong><p class="guide">男、女分别按 WTT 积分从高到低分为人数大致相等的 5 组。橙色为男子，紫色为女子。纵轴为奖金中位数（美元）。各组成员可能与图 6 不同。</p></figcaption>
+    <a href="/table-tennis-rankings/figures/07_wtt_quantiles.png" class="enlarge image-link" aria-label="打开图 7 · 按 WTT 积分分组的奖金中位数"><img src="/table-tennis-rankings/figures/07_wtt_quantiles.png" width="2000" height="1320" alt="随着 WTT 积分从高到低，两条线在 5 个组中均呈下降趋势。女子第 1 组的奖金中位数最高。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="/table-tennis-rankings/figures/07_wtt_quantiles.png" class="enlarge" aria-label="放大图 7 · 按 WTT 积分分组的奖金中位数">放大</a>
+    <a href="/table-tennis-rankings/figures/07_wtt_quantiles.png" download aria-label="下载图 7 · 按 WTT 积分分组的奖金中位数（PNG）">下载 PNG</a><span>2,000 × 1,320</span></div></figure><figure id="fig-08">
+    <figcaption><strong>图 8 · 两套积分体系下的分组奖金中位数</strong><p class="guide">4 条折线在同一尺度下展示 TTS 和 WTT 各组的奖金中位数。男、女各自按每套体系的积分分组，第 1 组积分最高。蓝色和橙色分别代表男子 TTS 组和 WTT 组，紫色和绿色分别代表女子 TTS 组和 WTT 组。纵轴为奖金中位数（美元）。两套体系下女子积分最高组的奖金中位数均为 $362,258。</p></figcaption>
+    <a href="/table-tennis-rankings/figures/08_quantile_median_compare.png" class="enlarge image-link" aria-label="打开图 8 · 两套积分体系下的分组奖金中位数"><img src="/table-tennis-rankings/figures/08_quantile_median_compare.png" width="2000" height="1320" alt="4 条下降的折线比较各组奖金中位数。女子两条线的起点均为 $362,258。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="/table-tennis-rankings/figures/08_quantile_median_compare.png" class="enlarge" aria-label="放大图 8 · 两套积分体系下的分组奖金中位数">放大</a>
+    <a href="/table-tennis-rankings/figures/08_quantile_median_compare.png" download aria-label="下载图 8 · 两套积分体系下的分组奖金中位数（PNG）">下载 PNG</a><span>2,000 × 1,320</span></div></figure><figure id="fig-09">
+    <figcaption><strong>图 9 · 前 K 名的奖金占比</strong><p class="guide">分别按奖金、TTS 积分和 WTT 积分选出前 K 名，折线表示这些人的奖金占所在组奖金总额的比例。左图为男子组，右图为女子组。蓝色圆点按奖金排序，橙色方块按 TTS 排序，绿色三角按 WTT 排序。各百分比均以相应匹配组内的奖金总额为分母。</p></figcaption>
+    <a href="/table-tennis-rankings/figures/09_prize_concentration.png" class="enlarge image-link" aria-label="打开图 9 · 前 K 名的奖金占比"><img src="/table-tennis-rankings/figures/09_prize_concentration.png" width="2000" height="1320" alt="累计奖金占比快速上升。取前 10 人时，两幅图中按 WTT 排名计算的占比都接近按奖金排名计算的占比。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="/table-tennis-rankings/figures/09_prize_concentration.png" class="enlarge" aria-label="放大图 9 · 前 K 名的奖金占比">放大</a>
+    <a href="/table-tennis-rankings/figures/09_prize_concentration.png" download aria-label="下载图 9 · 前 K 名的奖金占比（PNG）">下载 PNG</a><span>2,000 × 1,320</span></div></figure><figure id="fig-10">
+    <figcaption><strong>图 10 · 两套排名之间最大的名次差</strong><p class="guide">条形图展示匹配样本中组内 TTS 与 WTT 名次绝对差最大的 20 人。蓝色为男子，紫色为女子。最大差值为 16.5 名，原图将数值标签四舍五入到整数名次。积分并列可能产生半个名次的差值。本图直接比较两套积分排名。</p></figcaption>
+    <a href="/table-tennis-rankings/figures/10_ranking_difference.png" class="enlarge image-link" aria-label="打开图 10 · 两套排名之间最大的名次差"><img src="/table-tennis-rankings/figures/10_ranking_difference.png" width="2200" height="1450" alt="横向条形图比较 20 名运动员。最长的两条分别表示相差 16.5 名和 16 名。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="/table-tennis-rankings/figures/10_ranking_difference.png" class="enlarge" aria-label="放大图 10 · 两套排名之间最大的名次差">放大</a>
+    <a href="/table-tennis-rankings/figures/10_ranking_difference.png" download aria-label="下载图 10 · 两套排名之间最大的名次差（PNG）">下载 PNG</a><span>2,200 × 1,450</span></div></figure><figure id="fig-11">
+    <figcaption><strong>图 11 · 对每名运动员而言，哪套排名更接近奖金排名？</strong><p class="guide">横轴为 TTS 名次减去奖金名次，纵轴为 WTT 名次减去奖金名次。正值表示积分名次落后于奖金名次。蓝色实心点为男子，紫色空心点为女子。位于任一对角线上的点表示两套排名的绝对偏差相等。点到横轴的距离小于到纵轴的距离时，WTT 排名更接近奖金排名。部分点相互重叠。</p></figcaption>
+    <a href="/table-tennis-rankings/figures/11_individual_deviation.png" class="enlarge image-link" aria-label="打开图 11 · 对每名运动员而言，哪套排名更接近奖金排名？"><img src="/table-tennis-rankings/figures/11_individual_deviation.png" width="2000" height="1320" alt="62 名运动员带正负号的名次差。WTT 更接近奖金名次的有 38 人，TTS 更接近的有 17 人，两者绝对偏差相同的有 7 人。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="/table-tennis-rankings/figures/11_individual_deviation.png" class="enlarge" aria-label="放大图 11 · 对每名运动员而言，哪套排名更接近奖金排名？">放大</a>
+    <a href="/table-tennis-rankings/figures/11_individual_deviation.png" download aria-label="下载图 11 · 对每名运动员而言，哪套排名更接近奖金排名？（PNG）">下载 PNG</a><span>2,000 × 1,320</span></div></figure><figure id="fig-13">
+    <figcaption><strong>图 13 · 标准化排名积分的分布</strong><p class="guide">在同一性别和同一积分体系内，以样本标准差为单位表示每个积分高于或低于均值的程度。随后将标准化的观测值合并绘制直方图。纵轴均为运动员人数，两幅图分别采用各自的刻度。TTS 最高的一柱包含 15 人，WTT 最高的一柱包含 24 人。</p></figcaption>
+    <a href="/table-tennis-rankings/figures/13_score_distributions.png" class="enlarge image-link" aria-label="打开图 13 · 标准化排名积分的分布"><img src="/table-tennis-rankings/figures/13_score_distributions.png" width="2000" height="1320" alt="蓝色 TTS 和橙色 WTT 直方图按半个标准差的组距统计人数。WTT 在均值以下的峰更高。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="/table-tennis-rankings/figures/13_score_distributions.png" class="enlarge" aria-label="放大图 13 · 标准化排名积分的分布">放大</a>
+    <a href="/table-tennis-rankings/figures/13_score_distributions.png" download aria-label="下载图 13 · 标准化排名积分的分布（PNG）">下载 PNG</a><span>2,000 × 1,320</span></div></figure><figure id="fig-S1">
+    <figcaption><strong>补充图 · 使用原始世界排名的探索性拟合</strong><p class="guide">这张探索性图表将各匹配组内的奖金名次与已公布榜单中的原始名次配对。4 条拟合线分别对应两套体系和男、女两组。上方刻度标出部分奖金金额（美元）。这项早期拟合保留了原榜单的名次空缺，最终研究则在匹配样本内重新排名。</p></figcaption>
+    <a href="/table-tennis-rankings/supplement/early-rank-fit.png" class="enlarge image-link" aria-label="打开补充图 · 使用原始世界排名的探索性拟合"><img src="/table-tennis-rankings/supplement/early-rank-fit.png" width="4200" height="3000" alt="早期名次拟合图包含 4 条线，使用原始榜单名次，并为 TTS 和 WTT 分别标出积分尺度。" loading="lazy" decoding="async"></a>
+    <div class="actions"><a href="/table-tennis-rankings/supplement/early-rank-fit.png" class="enlarge" aria-label="放大补充图 · 使用原始世界排名的探索性拟合">放大</a>
+    <a href="/table-tennis-rankings/supplement/early-rank-fit.png" download aria-label="下载补充图 · 使用原始世界排名的探索性拟合（PNG）">下载 PNG</a><span>4,200 × 3,000</span></div></figure></section>
+<section id="downloads"><h2>复现说明与资料下载</h2>
+
+<p>Augustus Ji 主导了这项自主研究，提出研究问题并解读结果。Codex 协助完成数据准备、统计计算、可视化与报告撰写。ChatGPT 协助起草英文案例。该项目尚未经过同行评审。</p>
+<p>公开的验证脚本使用 4 份汇总工作簿重新生成结果摘要和图 12 更正版。完整分析需要获得授权的匹配数据工作簿。仅凭汇总数据无法还原个人观测记录。</p><ul class="files"><li><a href="/table-tennis-rankings/WTT-TTS-portfolio.zip" download>下载研究资料</a><span>ZIP · 1.23 MB</span><p>包含英文案例、读图指南、13 张原图、早期拟合图、更正图、4 份工作簿、2 个脚本和校验值。</p></li></ul><h3>Excel 工作簿</h3><ul class="files"><li><a href="/table-tennis-rankings/tables/correlations.xlsx" download>积分与奖金的相关性</a><span>XLSX · 6 KB</span><p>皮尔逊、斯皮尔曼和肯德尔相关系数估计值及其近似 95% 区间。</p></li><li><a href="/table-tennis-rankings/tables/cross-validation.xlsx" download>交叉验证</a><span>XLSX · 5 KB</span><p>各组及各积分体系重复五折交叉验证的均方根误差（RMSE）、平均绝对误差（MAE）和决定系数（R²）。</p></li><li><a href="/table-tennis-rankings/tables/bootstrap.xlsx" download>配对自助法差值</a><span>XLSX · 5 KB</span><p>差值均值、百分位数区间、尾部概率、重抽样次数和随机种子。</p></li><li><a href="/table-tennis-rankings/tables/rank-deviation.xlsx" download>排名偏差</a><span>XLSX · 4 KB</span><p>按组统计人数及平均绝对名次差。</p></li></ul><h3>Python 脚本与文档</h3><ul class="files"><li><a href="/table-tennis-rankings/README.md" download>英文项目说明（README）</a><span>MD · 4 KB</span><p>环境配置、文件结构与复现限制。下载 ZIP 压缩包即可保留完整的相对路径。</p></li><li><a href="/table-tennis-rankings/code/verify.py" download>验证结果摘要</a><span>PY · 7 KB</span><p>使用 openpyxl 重新生成公开结果和图 12 更正版。</p></li><li><a href="/table-tennis-rankings/code/main.py" download>运行统计分析</a><span>PY · 61 KB</span><p>在 Codex 辅助下整理的可移植分析代码。运行时需要数据字典所述的非公开输入数据。</p></li><li><a href="/table-tennis-rankings/requirements.txt" download>Python 依赖项</a><span>TXT · 1 KB</span><p>研究脚本所需的软件包版本。</p></li><li><a href="/table-tennis-rankings/evidence/results.json" download>机器可读的结果</a><span>JSON · 5 KB</span><p>各组估计值、验证得分和配对区间。</p></li><li><a href="/table-tennis-rankings/facts.md" download>方法与数据来源</a><span>MD · 6 KB</span><p>数据覆盖范围、来源局限、估计结果和敏感性检验。</p></li><li><a href="/table-tennis-rankings/data-dictionary.md" download>数据字典</a><span>MD · 5 KB</span><p>工作簿结构与派生变量定义。</p></li><li><a href="/table-tennis-rankings/figures.md" download>图表说明</a><span>MD · 14 KB</span><p>中文原图的英文解读、坐标轴说明与勘误。</p></li></ul></section>
+    </article>
+  </div>
+</main>
+<footer><div class="wrap masthead"><a href="/zh/#portfolio">返回作品集</a><a href="https://github.com/Augustusji">GitHub 个人主页</a><a href="#study">回到顶部</a></div></footer>
+<dialog aria-labelledby="viewer-title">
+  <div class="viewer-head">
+    <h2 id="viewer-title"></h2>
+    <form method="dialog"><button autofocus>关闭</button></form>
+  </div>
+  <div class="controls">
+    <button type="button" id="fit">适应窗口</button>
+    <button type="button" id="actual">原始大小</button>
+    <button type="button" id="out" aria-label="缩小">−</button>
+    <button type="button" id="in" aria-label="放大">+</button>
+    <output id="level" aria-live="polite"></output>
+    <a id="save" download>下载 PNG</a>
+  </div>
+  <div class="viewport" role="region" aria-label="可滚动查看的图表" tabindex="0" aria-describedby="description"><img alt=""></div>
+  <p id="description"></p>
+</dialog>
+
+</body>
+</html>

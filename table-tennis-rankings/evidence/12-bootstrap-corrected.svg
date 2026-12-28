@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="610" viewBox="0 0 1080 610" role="img" aria-labelledby="title desc">
+<title id="title">Paired differences in correlation with prize money</title>
+<desc id="desc">Only the men’s Kendall interval crosses zero. Both Spearman intervals by sex lie below zero, favoring WTT.</desc>
+<rect width="1080" height="610" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#15334e">
+<text x="30" y="42" font-size="30" text-anchor="start" font-weight="700" fill="#15334e">Which ranking follows prize money more closely?</text>
+<text x="30" y="77" font-size="20" text-anchor="start" font-weight="400" fill="#15334e">TTS minus WTT correlation   /   10,000 paired resamples per group</text>
+<text x="30" y="128" font-size="17" text-anchor="start" font-weight="700" fill="#15334e">Group</text>
+<text x="120" y="128" font-size="17" text-anchor="start" font-weight="700" fill="#15334e">Measure</text>
+<text x="255" y="128" font-size="17" text-anchor="start" font-weight="700" fill="#18699A">Higher WTT correlation</text>
+<text x="825" y="128" font-size="17" text-anchor="end" font-weight="700" fill="#15334e">Mean</text>
+<text x="950" y="128" font-size="17" text-anchor="middle" font-weight="700" fill="#15334e">95% interval</text>
+<rect x="18" y="144" width="1044" height="108" fill="#F2F6F9"/>
+<rect x="18" y="256" width="1044" height="108" fill="#EAF3FA"/>
+<rect x="18" y="368" width="1044" height="108" fill="#F2F6F9"/>
+<path d="M255.0 144v332" stroke="#D1DDE7" stroke-width="1"/>
+<text x="255.0" y="501" font-size="16" text-anchor="middle" font-weight="400" fill="#15334e">−0.4</text>
+<path d="M355.0 144v332" stroke="#D1DDE7" stroke-width="1"/>
+<text x="355.0" y="501" font-size="16" text-anchor="middle" font-weight="400" fill="#15334e">−0.3</text>
+<path d="M455.0 144v332" stroke="#D1DDE7" stroke-width="1"/>
+<text x="455.0" y="501" font-size="16" text-anchor="middle" font-weight="400" fill="#15334e">−0.2</text>
+<path d="M555.0 144v332" stroke="#D1DDE7" stroke-width="1"/>
+<text x="555.0" y="501" font-size="16" text-anchor="middle" font-weight="400" fill="#15334e">−0.1</text>
+<path d="M655.0 144v332" stroke="#183248" stroke-width="2"/>
+<text x="655.0" y="501" font-size="16" text-anchor="middle" font-weight="400" fill="#15334e">0.0</text>
+<path d="M755.0 144v332" stroke="#D1DDE7" stroke-width="1"/>
+<text x="755.0" y="501" font-size="16" text-anchor="middle" font-weight="400" fill="#15334e">0.1</text>
+<text x="30" y="177" font-size="18" text-anchor="start" font-weight="700" fill="#15334e">Pooled</text>
+<text x="120" y="177" font-size="18" text-anchor="start" font-weight="400" fill="#15334e">Spearman</text>
+<path d="M392.411 171H594.779" stroke="#146694" stroke-linecap="round" stroke-width="5"/>
+<circle cx="507.042" cy="171" r="7" fill="#146694" stroke="white" stroke-width="1.5"/>
+<text x="825" y="177" font-size="18" text-anchor="end" font-weight="700" fill="#146694">−0.148</text>
+<text x="950" y="177" font-size="18" text-anchor="middle" font-weight="400" fill="#146694">[−0.263, −0.060]</text>
+<text x="30" y="233" font-size="18" text-anchor="start" font-weight="700" fill="#15334e"></text>
+<text x="120" y="233" font-size="18" text-anchor="start" font-weight="400" fill="#15334e">Kendall</text>
+<path d="M364.754 227H575.834" stroke="#146694" stroke-linecap="round" stroke-width="5"/>
+<circle cx="473.105" cy="227" r="7" fill="#146694" stroke="white" stroke-width="1.5"/>
+<text x="825" y="233" font-size="18" text-anchor="end" font-weight="700" fill="#146694">−0.182</text>
+<text x="950" y="233" font-size="18" text-anchor="middle" font-weight="400" fill="#146694">[−0.290, −0.079]</text>
+<text x="30" y="289" font-size="18" text-anchor="start" font-weight="700" fill="#15334e">Men</text>
+<text x="120" y="289" font-size="18" text-anchor="start" font-weight="400" fill="#15334e">Spearman</text>
+<path d="M317.085 283H650.936" stroke="#146694" stroke-linecap="round" stroke-width="5"/>
+<circle cx="508.753" cy="283" r="7" fill="#146694" stroke="white" stroke-width="1.5"/>
+<text x="825" y="289" font-size="18" text-anchor="end" font-weight="700" fill="#146694">−0.146</text>
+<text x="950" y="289" font-size="18" text-anchor="middle" font-weight="400" fill="#146694">[−0.338, −0.004]</text>
+<text x="30" y="345" font-size="18" text-anchor="start" font-weight="700" fill="#15334e"></text>
+<text x="120" y="345" font-size="18" text-anchor="start" font-weight="400" fill="#15334e">Kendall</text>
+<path d="M292.927 339H669.463" stroke="#A44D18" stroke-linecap="round" stroke-width="5"/>
+<circle cx="487.25" cy="339" r="7" fill="#A44D18" stroke="white" stroke-width="1.5"/>
+<text x="825" y="345" font-size="18" text-anchor="end" font-weight="700" fill="#A44D18">−0.168</text>
+<text x="950" y="345" font-size="18" text-anchor="middle" font-weight="400" fill="#A44D18">[−0.362, 0.014]</text>
+<text x="30" y="401" font-size="18" text-anchor="start" font-weight="700" fill="#15334e">Women</text>
+<text x="120" y="401" font-size="18" text-anchor="start" font-weight="400" fill="#15334e">Spearman</text>
+<path d="M324.63 395H629.277" stroke="#146694" stroke-linecap="round" stroke-width="5"/>
+<circle cx="511.481" cy="395" r="7" fill="#146694" stroke="white" stroke-width="1.5"/>
+<text x="825" y="401" font-size="18" text-anchor="end" font-weight="700" fill="#146694">−0.144</text>
+<text x="950" y="401" font-size="18" text-anchor="middle" font-weight="400" fill="#146694">[−0.330, −0.026]</text>
+<text x="30" y="457" font-size="18" text-anchor="start" font-weight="700" fill="#15334e"></text>
+<text x="120" y="457" font-size="18" text-anchor="start" font-weight="400" fill="#15334e">Kendall</text>
+<path d="M324.211 451H613.763" stroke="#146694" stroke-linecap="round" stroke-width="5"/>
+<circle cx="477.833" cy="451" r="7" fill="#146694" stroke="white" stroke-width="1.5"/>
+<text x="825" y="457" font-size="18" text-anchor="end" font-weight="700" fill="#146694">−0.177</text>
+<text x="950" y="457" font-size="18" text-anchor="middle" font-weight="400" fill="#146694">[−0.331, −0.041]</text>
+<text x="30" y="552" font-size="20" text-anchor="start" font-weight="700" fill="#15334e">Only the men’s Kendall interval crosses zero. The direction of this difference is uncertain.</text>
+<text x="30" y="585" font-size="17" text-anchor="start" font-weight="400" fill="#456278">Figure 12 revised with the row labels and scale from the bootstrap table.</text>
+</g></svg>
